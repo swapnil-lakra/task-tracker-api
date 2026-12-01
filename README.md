@@ -83,3 +83,6 @@ Delete a task (`204 No Content`):
 ```bash
 curl -i -X DELETE http://localhost:8080/api/tasks/1
 ```
+
+## License
+This project is licensed under the [MIT License](LICENCE).
